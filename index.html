@@ -8,26 +8,142 @@
 <body>
     <!-- navbar -->
     <header>
-     <nav>
+     <nav class="navbar">
+      <a href="#hero" class="navbar-nama">Naufal Ergi Ramadhan</a>
         <ul>
-            <li><a href="#hero">Hero</a></li>
-            <li><a href="#about">About</a></li>
+            <li><a href="#about">Tentang Saya</a></li>
             <li><a href="#skills">Skills</a></li>
-            <li><a href="#projects">Projects</a></li>
-            <li><a href="#contact">Contact</a></li>
+            <li><a href="#projects">Project</a></li>
+            <li><a href="#contact">kontak</a></li>
+            
         </ul>
      </nav>
     </header>
 
+   <main>
     <!-- Hero Section -->
      <section class ="hero" id="hero">
         <h1>Naufal Ergi Ramadhan</h1>
         <p>IT Student • Technology Enthusiast</p>
         <img src="img/fotoprofil.jpeg" alt="Foto Profil" width="200" height="200">
+        <div class="hero-actions">
+            <a href="#projects" class="btn">Lihat Project</a>
+            <a href="#contact" class="btn">Hubungi Saya</a>
+        </div>
      </section>
+
+     <!-- About Section -->
+     <section class="about" id="about">
+        <h2>Tentang Saya</h2>
+        <p>Halo, saya seorang mahasiswa baru Teknik Informatika Universitas Pasundan yang sedang belajar mengenal dunia IT dari dasar. Meskipun masih pemula, rasa ingin tahu saya terhadap teknologi. Ke depannya, saya ingin terus berkembang, menambah pengalaman lewat berbagai proyek, dan suatu saat nanti mampu menciptakan karya teknologi yang berguna bagi banyak orang.</p>
+     </section>
+
+       <!-- Skills Section -->
+       <section class="skills" id="skills">
+         <h2>Skills</h2>
+         <p>Berikut adalah skill yang sudah saya kuasai dan sedang saya pelajari:</p>
+         <h3>sudah dikuasai</h3>
+         <ul>
+            <li>HTML</li>
+            <li>CSS Dasar</li>
+            <li>git & GitHub</li>
+         </ul>
+         <h3>sedang dipelajari</h3>
+         <ul>
+            <li>JavaScript Dasar</li>
+            <li>CSS Lanjutan</li>
+            <li>SQL</li>
+         </ul>
+
+      </section>
+
+      <!-- Projects Section -->
+      <section class="projects" id="projects">
+        <h2>Projects</h2>
+        <p> 3 project yang mewakili apa yang sudah saya pelajari:</p>
+        <div class="project-grid">
+            <div class="project-card">
+               <img src="img/streamerpage.png" alt="Project 1" width="300" height="200">
+                <h3>Project 1</h3>
+                <p>project 1 Latihan dari tugas kuliah.</p>
+                <a href="https://github.com/naufalramadhan070925-cell/itw2026_263040033/blob/main/wpuubelajarweb/13-css-basic-layouting/latihan-streamer-page.html" class="btn">Lihat Project</a>
+            </div>
+            <div class="project-card">
+               <img src="img/hindia.png" alt="Project 2" width="300" height="200">
+                <h3>Project 2</h3>
+                <p>project 2 Latihan dari tugas kuliah.</p>
+                <a href="https://github.com/naufalramadhan070925-cell/itw2026_263040033/tree/main/wpuubelajarweb/12-studi-kasus-2" target="_blank" class="btn">Lihat Project</a>
+            </div>
+            <div class="project-card">
+               <img src="img/sneaker-card.png" alt="Project 3" width="300" height="200">
+                <h3>Project 3</h3>
+                <p>project 3 Latihan dari tugas kuliah.</p>
+                <a href="https://github.com/naufalramadhan070925-cell/itw2026_263040033/blob/main/wpuubelajarweb/11-box-model/latihan-sneakers-card.html" target="_blank" class="btn">Lihat Project</a>
+            </div>
         
+      </section>
 
+      <!-- Contact Section -->
+<section class="contact" id="contact">
+    <h2>Kontak</h2>
+    <p class="contact-intro">
+        Punya pertanyaan atau ajakan kolaborasi? Kirim pesan lewat form ini atau hubungi saya langsung.
+    </p>
 
+    <div class="contact-layout">
+        <!-- Kolom Kiri: Info Kontak -->
+        <address class="contact-info">
+            <dl>
+                <div class="contact-item">
+                    <dt>Email</dt>
+                    <dd><a href="mailto:naufalramadhan070925@gmail.com">naufalramadhan070925@gmail.com</a></dd>
+                </div>
+                <div class="contact-item">
+                    <dt>GitHub</dt>
+                    <dd><a href="https://github.com/naufalramadhan070925-cell" target="_blank">github.com/naufalramadhan070925-cell</a></dd>
+                </div>
+                <div class="contact-item">
+                    <dt>LinkedIn</dt>
+                    <dd><a href="https://www.linkedin.com/in/naufal-ramadhan-99a8583b6" target="_blank">Naufal Ramadhan</a></dd>
+                </div>
+                <div class="contact-item">
+                    <dt>Instagram</dt>
+                    <dd><a href="https://www.instagram.com/naufallrmdhan?bqrl=MXdkdWdybWF2c3ZqMA%3D%3D&utm_source=qr" target="_blank">@naufallrmdhan</a></dd>
+                </div>
+                <div class="contact-item">
+                    <dt>TikTok</dt>
+                    <dd><a href="http://www.tiktok.com/@naufallrmdhan" target="_blank">@naufallrmdhan</a></dd>
+                </div>
+            </dl>
+        </address>
+
+        <!-- Kolom Kanan: Form -->
+        <form class="contact-form" action="#" method="post">
+            <div class="form-group">
+                <label for="nama">Nama</label>
+                <input type="text" id="nama" name="nama" required>
+            </div>
+
+            <div class="form-group">
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" required>
+            </div>
+
+            <div class="form-group">
+                <label for="pesan">Pesan</label>
+                <textarea id="pesan" name="pesan" rows="6" required></textarea>
+            </div>
+
+            <button type="submit" class="btn-submit">Kirim Pesan</button>
+        </form>
+    </div>
+ </section>
+
+ </main>
+
+ <footer>
+    <p>&copy; 2026 Naufal Ergi Ramadhan. All rights reserved.</p>
+    
 
 </body>
 </html>
