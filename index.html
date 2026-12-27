@@ -4,18 +4,24 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Potofolio-Naufal Ergi Ramadhan</title>
+    <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
     <!-- navbar -->
     <header>
      <nav class="navbar">
       <a href="#hero" class="navbar-nama">Naufal Ergi Ramadhan</a>
-        <ul>
+      <input type="checkbox" id="menu-toggle" class="menu-toggle">
+      <label for="menu-toggle" class="hamburger">
+          <span></span>
+          <span></span>
+          <span></span>
+      </label>
+        <ul class="navbar-menu">
             <li><a href="#about">Tentang Saya</a></li>
             <li><a href="#skills">Skills</a></li>
             <li><a href="#projects">Project</a></li>
             <li><a href="#contact">kontak</a></li>
-            
         </ul>
      </nav>
     </header>
@@ -25,7 +31,9 @@
      <section class ="hero" id="hero">
         <h1>Naufal Ergi Ramadhan</h1>
         <p>IT Student • Technology Enthusiast</p>
-        <img src="img/fotoprofil.jpeg" alt="Foto Profil" width="200" height="200">
+        <figure class="hero-photo">
+            <img src="img/fotoprofil.jpeg" alt="Foto Profil" width="200" height="200">
+        </figure>
         <div class="hero-actions">
             <a href="#projects" class="btn">Lihat Project</a>
             <a href="#contact" class="btn">Hubungi Saya</a>
@@ -80,7 +88,7 @@
                 <p>project 3 Latihan dari tugas kuliah.</p>
                 <a href="https://github.com/naufalramadhan070925-cell/itw2026_263040033/blob/main/wpuubelajarweb/11-box-model/latihan-sneakers-card.html" target="_blank" class="btn">Lihat Project</a>
             </div>
-        
+        </div>
       </section>
 
       <!-- Contact Section -->
@@ -141,9 +149,9 @@
 
  </main>
 
- <footer>
+ <footer class="footer">
     <p>&copy; 2026 Naufal Ergi Ramadhan. All rights reserved.</p>
-    
+ </footer>
 
 </body>
 </html>

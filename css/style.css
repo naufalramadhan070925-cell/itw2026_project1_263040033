@@ -1,0 +1,159 @@
+@import url('https://fonts.googleapis.com/css2?family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&display=swap');
+
+:root {
+  --hitam: #0d0d0d;
+  --arang: #1a1a1a;
+  --emas: #d4af37;
+  --emas-muda: #f2d675;
+  --garis: #3a3222;
+  --teks: #f5efe0;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Merriweather', serif;
+  background-color: var(--hitam);
+  color: var(--teks);
+  line-height: 1.6;
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+a {
+  color: var(--emas);
+  text-decoration: none;
+}
+
+header {
+  background-color: var(--arang);
+  border-bottom: 1px solid var(--garis);
+  position: sticky;
+  top: 0;
+  z-index: 999;
+}
+
+header .navbar {
+  width: 90%;
+  max-width: 1000px;
+  margin: 10px auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+header .navbar .navbar-nama {
+  color: var(--emas);   
+  font-size: 18px;
+  font-weight: bold;
+  transition: 0.3s;
+}
+header .navbar .navbar-nama:hover {
+  color: var(--emas-muda);
+}
+
+.menu-toggle {
+  display: none;
+}
+
+.hamburger {
+  display: none;
+  flex-direction: column;
+  gap: 5px;
+  cursor: pointer;
+}
+
+.hamburger span {
+  width: 26px;
+  height: 3px;
+  background-color: var(--emas);
+  transition: 0.3s;
+}
+
+header .navbar .navbar-menu {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+}
+
+header .navbar .navbar-menu a{
+  color: var(--teks);
+  font-size: 14px;
+  position: relative;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+header .navbar .navbar-menu a::after {
+  background-color: var(--emas);
+  content: '';
+  position: absolute;
+  width: 0;
+  height: 2px;
+  left: 0;
+  bottom: -5px;
+  transition: 0.3s;
+}
+
+header .navbar .navbar-menu a:hover{
+  color: var(--emas-muda);
+}
+header .navbar .navbar-menu a::after {
+  width: 100px;
+}
+
+main {
+  width: 90%;
+  max-width: 1000px;
+  margin: 40px auto;
+
+}
+
+@keyframes muncul {
+  from {
+    opacity: 0;
+    transform: translateY(25px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+main .hero {
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding: 50px 20px;
+  animation: muncul 0.8s ease;
+}
+
+main .hero h1 {
+  background: linear-gradient(to right, var(--emas), var(--emas-muda));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  text-align: center;
+}   
+
+main .hero p {
+  font-size: 16px;
+  color: var(--emas-muda);
+}
+
+main .hero-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  
+
+}
