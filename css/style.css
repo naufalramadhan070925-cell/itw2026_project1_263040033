@@ -251,4 +251,13 @@ main .skills ul {
   gap: 10px;
 }
 
+main .skills ul li {
+  background-color: var(--hitam);
+  border: 1px solid var(--garis);
+  padding: 8px 16px;
+  border-radius: 8px;
+  font-size: 13px;
+  transition: 0.3s;
+}
+
 
