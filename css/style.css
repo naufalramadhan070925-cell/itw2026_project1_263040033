@@ -225,4 +225,10 @@ main .skills {
   margin-bottom: 40px;
 }
 
+main .skills h2 {
+  font-size: 30px;
+  color: var(--emas);
+  margin-bottom: 10px;
+}
+
 
