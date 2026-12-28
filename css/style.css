@@ -264,3 +264,15 @@ main .skills ul li:hover {
   border-color: var(--emas);
   color: var(--emas-muda);
 }
+
+main .projects {
+  margin-bottom: 50px;
+}
+
+main .projects h2 {
+  font-size: 26px;
+  color: var(--emas);
+  margin-bottom: 10px;
+  border-left: 5px solid var(--emas);
+  padding-left: 12px;
+}
