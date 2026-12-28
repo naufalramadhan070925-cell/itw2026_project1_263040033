@@ -260,4 +260,7 @@ main .skills ul li {
   transition: 0.3s;
 }
 
-
+main .skills ul li:hover {
+  border-color: var(--emas);
+  color: var(--emas-muda);
+}
