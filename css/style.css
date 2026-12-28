@@ -190,5 +190,10 @@ main .hero .hero-actions{
   transition: 0.3s;
 }
 
+.btn:hover {
+  background-color: var(--emas-muda);
+  transform: translateY(-2px);
+}
+
 
 
