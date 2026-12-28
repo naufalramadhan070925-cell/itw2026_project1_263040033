@@ -372,5 +372,15 @@ main .contact .contact-item dt {
   text-transform:uppercase;
 }
 
+main .contact .contact-item dd a {
+  font-size: 13px;
+  word-break: break-word;
+  transition: 0.3s;
+}
+
+main .contact .contact-item dd a:hover {
+  color: var(--emas-muda);
+}
+
 
 
