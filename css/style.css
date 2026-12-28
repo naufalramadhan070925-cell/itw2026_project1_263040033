@@ -337,7 +337,10 @@ main .contact h2{
   padding-left: 12px;
 }
 
-
+main .contact .contact-intro {
+  font-size: 14px;
+  margin-bottom: 25px;
+}
 
 
 
