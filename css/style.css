@@ -297,6 +297,12 @@ main .projects .project-card {
   transition: 0.3s;
 }
 
+main .projects .project-card:hover {
+  border-color: var(--emas);
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgb(0 0 0 / 0.5);
+}
+
 
 
 
