@@ -276,3 +276,8 @@ main .projects h2 {
   border-left: 5px solid var(--emas);
   padding-left: 12px;
 }
+
+main .projects p {
+  font-size: 15px;
+  margin-bottom: 25px;
+}
