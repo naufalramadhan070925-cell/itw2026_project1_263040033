@@ -348,6 +348,14 @@ main .contact .contact-layout{
   gap: 25px;
 }
 
+main .contact .contact-info{
+  font-style: normal;
+  background-color: var(--arang);
+  border: 1px solid var(--garis);
+  border-radius: 12px;
+  padding: 25px;
+}
+
 
 
 
