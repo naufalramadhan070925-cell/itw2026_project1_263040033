@@ -277,7 +277,26 @@ main .projects h2 {
   padding-left: 12px;
 }
 
-main .projects p {
+main .projects > p {
   font-size: 15px;
   margin-bottom: 25px;
 }
+main .projects .project-grid{
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 20px;
+}
+main .projects .project-card {
+  background-color: var(--arang);
+  border: 1px solid var(--garis);
+  border-radius: 12px;
+  padding: 15px;
+  display:flex;
+  flex-direction: column;
+  gap: 10px;
+  transition: 0.3s;
+}
+
+
+
+
