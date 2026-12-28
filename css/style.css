@@ -195,5 +195,12 @@ main .hero .hero-actions{
   transform: translateY(-2px);
 }
 
+main .about {
+  background-color: var(--arang);
+  padding: 30px;
+  border-radius: 14px;
+  border: 3px solid var(--garis);
+  margin-bottom: 40px;
+}
 
 
