@@ -342,5 +342,13 @@ main .contact .contact-intro {
   margin-bottom: 25px;
 }
 
+main .contact .contact-layout{
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 25px;
+}
+
+
+
 
 
