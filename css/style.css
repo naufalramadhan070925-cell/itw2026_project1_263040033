@@ -311,6 +311,21 @@ main .projects .project-card img {
   border-radius: 5px;
 }
 
+main .projects .project-card h3 {
+  font-size: 17px;
+  color: var(--emas-muda);
+}
+
+main .projects .project-card p {
+  font-size: 13px;
+}
+
+main .projects .project-card .btn {
+  margin-top: auto;
+  text-align: center;
+}
+
+
 
 
 
