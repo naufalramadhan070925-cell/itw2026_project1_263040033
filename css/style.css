@@ -361,6 +361,9 @@ main .contact .contact-item {
   border-bottom: 1px solid var(--garis);
 }
 
+main .contact .contact-item:last-child {
+  border-bottom: none;
+}
 
 
 
