@@ -231,4 +231,8 @@ main .skills h2 {
   margin-bottom: 10px;
 }
 
+main .skills p {
+  font-size: 18px;
+  color: var(--teks);
+}
 
