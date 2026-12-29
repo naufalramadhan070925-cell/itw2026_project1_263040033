@@ -382,5 +382,13 @@ main .contact .contact-item dd a:hover {
   color: var(--emas-muda);
 }
 
+main .contact .contact-form {
+  background-color: var(--arang);
+  border: 1px solid var(--garis);
+  border-radius: 12px;
+  padding: 25px;
+}
+
+
 
 
