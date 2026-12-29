@@ -401,6 +401,23 @@ main .contact .form-group label {
 
 }
 
+main .contact .form-group input,
+main .contact .form-group textarea{
+  width: 100%;
+  padding: 10px;
+  font-family: inherit;
+  font-size: 14px;
+  background-color: var(--hitam);
+  color: var(--teks);
+  border: 1px solid var(--garis);
+  border-radius: 8px;
+}
+
+main .contact .form-group input:focus,
+main .contact .form-group textarea:focus {
+  outline: none;
+  border-color: var(--emas);
+}
 
 
 
