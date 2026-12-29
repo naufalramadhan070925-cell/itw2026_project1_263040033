@@ -437,4 +437,12 @@ main .contact .btn-submit:hover {
   transform: translateY(-2px);
 }
 
+.footer {
+  background-color: var(--arang);
+  border-top: 2px solid var(--garis);
+  text-align: center;
+  padding: 20px;
+  font-size: 13px;
+}
+
 
