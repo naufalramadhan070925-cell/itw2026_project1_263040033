@@ -54,7 +54,7 @@ header .navbar {
   justify-content: space-between;
   align-items: center;
 }
-
+ 
 header .navbar .navbar-nama {
   color: var(--emas);   
   font-size: 18px;
