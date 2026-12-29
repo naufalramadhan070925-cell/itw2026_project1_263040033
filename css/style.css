@@ -389,6 +389,18 @@ main .contact .contact-form {
   padding: 25px;
 }
 
+main .contact .form-group {
+  margin-bottom: 15x;
+}
+
+main .contact .form-group label {
+  display: block;
+  font-size: 13px;
+  color: var(--emas-muda);
+  margin-bottom: 5px;
+
+}
+
 
 
 
