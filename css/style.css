@@ -419,5 +419,22 @@ main .contact .form-group textarea:focus {
   border-color: var(--emas);
 }
 
+main .contact .btn-submit {
+  padding: 10px 24px;
+  background-color: var(--emas);
+  color: var(--hitam);
+  border: none;
+  border-radius: 8px;
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+main .contact .btn-submit:hover {
+  background-color: var(--emas-muda);
+  transform: translateY(-2px);
+}
 
 
