@@ -2,7 +2,7 @@
 - Nama  : Naufal Ergi Ramadhan
 - NIM   : 263040033
 - Kelas : A
-- Live  : https://github.com/naufalramadhan070925-cell/itw2026_project1_263040033
+- Live  : https://naufalramadhan070925-cell.github.io/itw2026_project1_263040033/
 ## Deskripsi
 Website ini adalah portofolio pribadi yang saya buat untuk Project 1 mata kuliah Internet dan Teknologi Web di Universitas Pasundan. Di sini saya cuma pakai HTML dan CSS aja (tanpa JavaScript atau framework) sambil belajar dari dasar. Isinya ada perkenalan diri, skill yang sudah dan sedang saya pelajari, 3 project dari latihan kuliah, serta bagian kontak lengkap dengan form pesan. 
 ## Desain
